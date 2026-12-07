@@ -9,4 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3945-digit-frequency-score](https://github.com/monikajakkamsetty/leet_code/tree/master/3945-digit-frequency-score) |
+## Array
+|  |
+| ------- |
+| [1089-duplicate-zeros](https://github.com/monikajakkamsetty/leet_code/tree/master/1089-duplicate-zeros) |
+## Two Pointers
+|  |
+| ------- |
+| [1089-duplicate-zeros](https://github.com/monikajakkamsetty/leet_code/tree/master/1089-duplicate-zeros) |
 <!---LeetCode Topics End-->
