@@ -12,9 +12,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/monikajakkamsetty/leet_code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/monikajakkamsetty/leet_code/tree/master/1089-duplicate-zeros) |
 ## Two Pointers
 |  |
 | ------- |
 | [1089-duplicate-zeros](https://github.com/monikajakkamsetty/leet_code/tree/master/1089-duplicate-zeros) |
+## Binary Search
+|  |
+| ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/monikajakkamsetty/leet_code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 <!---LeetCode Topics End-->
